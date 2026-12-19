@@ -1,0 +1,15 @@
+Python is a high-level programming language.
+Python is used for Artificial Intelligence,
+Machine Learning, Web Development and Automation.
+
+Generative AI is a type of artificial intelligence
+that can generate new content such as text, images
+and code.
+
+LangChain is a framework used to build applications
+powered by Large Language Models.
+
+RAG stands for Retrieval-Augmented Generation.
+It retrieves relevant information from external
+knowledge sources and uses that information
+to generate answers.
